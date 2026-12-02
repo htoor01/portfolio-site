@@ -53,9 +53,11 @@ export default function Education() {
                       <ChevronDown size={12} aria-hidden="true" className="transition-transform group-open:rotate-180" />
                     </summary>
                     <div className="mt-2 max-w-2xl rounded border border-border bg-background p-4 text-xs leading-relaxed text-muted-foreground">
-                      <p><span className="font-medium text-foreground">Curriculum:</span> Python, SQL, FastAPI, Postman, Git, HTTP, and Client-Server models.</p>
-                      <p className="mt-2"><span className="font-medium text-foreground">Capstone:</span> Built a CRUD project (a Chatroom) with a team of 5.</p>
-                      <p className="mt-2"><a href="https://rutgersblueprint.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-cyan"><ExternalLink size={12} aria-hidden="true" />Blueprint official page</a></p>
+  <p><span className="font-medium text-foreground">Curriculum:</span> Python, SQL, FastAPI, Postman, Git, HTTP, WebSockets, and Client-Server models.</p>
+                      <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
+                  <a href="https://rutgersblueprint.com" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-cyan"><ExternalLink size={12} aria-hidden="true" />Blueprint official page</a>
+                  <a href="https://github.com/htoor01/blueprint-f26" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-cyan"><ExternalLink size={12} aria-hidden="true" />Capstone project repo</a>
+                </div>
                     </div>
                   </details>
                   <details className="group w-full">
