@@ -4,7 +4,6 @@ import { useEffect, useState } from 'react'
 // useState is still used inside TypingEffect
 import { motion } from 'framer-motion'
 import { ArrowDown } from 'lucide-react'
-import Image from 'next/image'
 
 
 const TYPING_STRINGS = [
@@ -95,34 +94,18 @@ export default function Hero() {
             <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/60" />
             <span className="w-2.5 h-2.5 rounded-full bg-green-500/60" />
           </div>
-          <div className="flex items-start gap-6">
-            {/* Left: text content */}
-            <div className="flex-1 min-w-0">
-              <div className="mb-1">
-                <span className="text-muted-foreground">$ </span>
-                <span className="text-cyan">whoami</span>
-              </div>
-              <div className="mb-3">
-                <span className="text-muted-foreground">→ </span>
-                <span className="text-foreground">CS Student at Rutgers, previous Founding Software Engineer at Lotari, current Backend Software Engineer at Public Invention &amp; Backend Software Engineer Fellow at Rutgers Blueprint</span>
-              </div>
-              <div className="border-t border-border pt-3">
-                <span className="text-muted-foreground">→ </span>
-                <span className="text-foreground">Open to SWE Backend and Infra roles for Summer 2027.</span>
-              </div>
+          <div className="min-w-0">
+            <div className="mb-1">
+              <span className="text-muted-foreground">$ </span>
+              <span className="text-cyan">whoami</span>
             </div>
-            {/* Right: profile photo */}
-            <div className="flex-shrink-0">
-              <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden border-2 border-cyan/30 ring-2 ring-border">
-                <Image
-                  src="/haaris-toor.jpg"
-                  alt="Haaris Toor"
-                  width={96}
-                  height={96}
-                  className="w-full h-full object-cover"
-                  priority
-                />
-              </div>
+            <div className="mb-3">
+              <span className="text-muted-foreground">→ </span>
+              <span className="text-foreground">CS Student at Rutgers, previous Founding Software Engineer at Lotari, current Backend Software Engineer at Public Invention &amp; Backend Software Engineer Fellow at Rutgers Blueprint</span>
+            </div>
+            <div className="border-t border-border pt-3">
+              <span className="text-muted-foreground">→ </span>
+              <span className="text-foreground">Open to SWE Backend and Infra roles for Summer 2027.</span>
             </div>
           </div>
         </motion.div>
