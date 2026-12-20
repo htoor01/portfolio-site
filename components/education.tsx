@@ -1,7 +1,6 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ExternalLink } from 'lucide-react'
 
 function FadeIn({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) {
   return (
@@ -11,7 +10,11 @@ function FadeIn({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
   )
 }
 
-const linkClass = 'inline-flex items-center gap-1.5 text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-cyan'
+const ACTIVITIES = [
+  'Muslim Tech Collaborative (MTC)',
+  'Blueprint Backend Engineer Fellow',
+  'COGS Game Developer',
+]
 
 export default function Education() {
   return (
@@ -26,47 +29,12 @@ export default function Education() {
               <p className="text-sm text-muted-foreground mt-0.5">Bachelor&apos;s Degree in Computer Science</p>
               <div className="mt-6">
                 <p className="text-xs font-mono text-cyan uppercase tracking-wider mb-2">Activities</p>
-                <ul className="flex flex-col gap-4 list-disc pl-4 text-xs leading-relaxed text-muted-foreground marker:text-cyan">
-                  <li>
-                    <div className="flex flex-col gap-1">
-                      <p className="font-mono text-foreground">Muslim Tech Collaborative (MTC)</p>
-                      <p><span className="font-medium text-foreground">Hackathons:</span> Participated in the first two MTC hackathons of the Rutgers (New Brunswick) chapter.</p>
-                      <p><span className="font-medium text-foreground">Community:</span> Connected with the larger MTC community across the USA.</p>
-                      <p className="flex flex-wrap gap-x-4 gap-y-2">
-                        <a href="https://mtcrutgers.com" target="_blank" rel="noopener noreferrer" className={linkClass}><ExternalLink size={12} aria-hidden="true" />MTC Rutgers official page</a>
-                        <a href="https://www.linkedin.com/company/muslimtechcollab/home" target="_blank" rel="noopener noreferrer" className={linkClass}><ExternalLink size={12} aria-hidden="true" />MTC national LinkedIn</a>
-                      </p>
-                    </div>
-                  </li>
-                  <li>
-                    <div className="flex flex-col gap-1">
-                      <a href="https://rumad.club" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 self-start font-mono text-foreground transition-colors hover:text-cyan">
-                        <ExternalLink size={12} aria-hidden="true" />
-                        <span>Mobile App Development (RUMAD)</span>
-                        <span className="font-sans text-muted-foreground">· General Member</span>
-                      </a>
-                    </div>
-                  </li>
-                  <li>
-                    <div className="flex flex-col gap-1">
-                      <p className="font-mono text-foreground">Blueprint Backend Fellow</p>
-                      <p><span className="font-medium text-foreground">Curriculum:</span> Python, SQL, FastAPI, Postman, Git, HTTP, WebSockets, and Client-Server models.</p>
-                      <p className="flex flex-wrap gap-x-4 gap-y-2">
-                        <a href="https://rutgersblueprint.com" target="_blank" rel="noopener noreferrer" className={linkClass}><ExternalLink size={12} aria-hidden="true" />Blueprint official page</a>
-                        <a href="https://github.com/htoor01/blueprint-f26" target="_blank" rel="noopener noreferrer" className={linkClass}><ExternalLink size={12} aria-hidden="true" />Capstone project repo</a>
-                      </p>
-                    </div>
-                  </li>
-                  <li>
-                    <div className="flex flex-col gap-1">
-                      <p className="font-mono text-foreground">Creation of Games Society (COGS)</p>
-                      <p><span className="font-medium text-foreground">Mini-Game:</span> Built a game with local multiplayer and a scoreboard feature for upload to the COGS official page.</p>
-                      <p><span className="font-medium text-foreground">GitHub:</span> The repository is private for now; a public link is coming soon.</p>
-                      <p>
-                        <a href="https://cogs.club/home" target="_blank" rel="noopener noreferrer" className={linkClass}><ExternalLink size={12} aria-hidden="true" />COGS official page</a>
-                      </p>
-                    </div>
-                  </li>
+                <ul className="flex flex-wrap gap-1.5">
+                  {ACTIVITIES.map((activity) => (
+                    <li key={activity} className="px-2 py-0.5 rounded text-xs font-mono bg-secondary text-muted-foreground">
+                      {activity}
+                    </li>
+                  ))}
                 </ul>
               </div>
             </div>
