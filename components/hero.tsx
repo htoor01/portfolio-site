@@ -101,7 +101,7 @@ export default function Hero() {
             </div>
             <div className="mb-3">
               <span className="text-muted-foreground">→ </span>
-              <span className="text-foreground">CS Student at Rutgers, previous Founding Software Engineer at Lotari, current Backend Software Engineer at Public Invention &amp; Backend Software Engineer Fellow at Rutgers Blueprint</span>
+                <span className="text-foreground">Computer Science graduate from Rutgers, software engineer, open source. I work on backend systems and infrastructure, with a focus on observability and AppSec.</span>
             </div>
             <div className="border-t border-border pt-3">
               <span className="text-muted-foreground">→ </span>
