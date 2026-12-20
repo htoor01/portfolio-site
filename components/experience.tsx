@@ -22,8 +22,8 @@ const EXPERIENCES: Experience[] = [
     period: 'NOV 2025 – JUN 2026',
     location: 'Remote',
     type: ['Startup', 'Engineering'],
-    description: 'At Lotari, an early-stage legal-tech startup that passed a SOC 2 Type I audit, I built a product solo from PRD to MVP: a FastAPI/React service on AWS that triages legal requests with an explainable, admin-configurable rules engine. I also traced a product’s silent document-extraction failures to a missing IAM permission and moved its deploys to GitHub Actions.',
-    stack: ['Python', 'FastAPI', 'TypeScript', 'React', 'AWS', 'GitHub Actions'],
+    description: 'At Lotari, an early-stage legal-tech startup, I built a FastAPI/React legal-request triage product solo from PRD to MVP on AWS, classifying matters and routing them through an explainable, admin-configurable rules engine. I also restored its document extraction pipeline, moved deploys to GitHub Actions, and helped consolidate over 10 apps into a monorepo.',
+    stack: ['Python', 'FastAPI', 'TypeScript', 'React', 'AWS', 'Amazon Textract', 'GitHub Actions'],
     links: [
       { label: 'Lotari', href: 'https://www.lotari.ai' },
     ],
@@ -34,8 +34,8 @@ const EXPERIENCES: Experience[] = [
     period: 'OCT 2026 – Present',
     location: 'Remote',
     type: ['Open Source', 'Engineering'],
-    description: 'I’m a backend and AWS engineer on Librecorder, an open-source medical screening platform built by a volunteer team in weekly Agile sprints. I recovered unversioned production code from a live EC2 server into GitHub, cut the dev environment from 144 packages to 5, and I’m now building CI and refactoring the Flask backend.',
-    stack: ['Python', 'Flask', 'pytest', 'GitHub Actions', 'AWS'],
+    description: 'I’m a backend and AWS engineer on Librecorder, an open-source medical screening platform run by a 10-person volunteer team. I harden the Flask backend, recover unversioned production code, and stabilize the AWS deployment while cutting costs and simplifying volunteer setup.',
+    stack: ['Python', 'Flask', 'pytest', 'GitHub Actions', 'AWS', 'Linux'],
     links: [
       { label: 'Project Page', href: 'https://pubinv.org/project/librecorder-project' },
       { label: 'Repo', href: 'https://github.com/PubInv/librecorder' },
@@ -47,7 +47,7 @@ const EXPERIENCES: Experience[] = [
     period: 'MAY 2026 – NOV 2026',
     location: 'Mercerville, NJ',
     type: ['Tutoring', 'Engineering'],
-    description: 'I co-taught Java, OOP and DSA to a 45-student cohort, which reached a 91% pass rate on the district exam. To fix the grading bottleneck, I built AutoTA, an open-source autograder that tests each submission in a locked-down Docker container and cut grading from 3–6 hours to 20–30 minutes across 3 classes.',
+    description: 'I built and maintain AutoTA, an open-source Spring Boot autograder that tests submissions in resource-limited Docker containers and cut grading from hours to minutes across 3 classes. I also co-led Java and OOP classes for a 45-student cohort, which reached a 91% pass rate on the district exam.',
     stack: ['Java', 'Spring Boot', 'JUnit', 'Docker', 'GitHub Actions', 'Google Classroom API'],
     links: [
       {
@@ -63,7 +63,7 @@ const EXPERIENCES: Experience[] = [
     period: 'JAN 2026 – MAY 2026',
     location: 'Remote',
     type: 'Contract',
-    description: 'I created training and evaluation data for multimodal AI models, judging AI-generated images and writing adversarial prompts to produce preference data. I also annotated videos with timestamped captions and wrote Q&A pairs that test visual reasoning.',
+    description: 'I created training and evaluation data for multimodal AI models, judging AI-generated images, writing adversarial prompts, and annotating videos with timestamped captions and visual-reasoning Q&A pairs.',
     stack: ['Multimodal AI', 'Prompt Engineering', 'Computer Vision', 'Data Labeling', 'Evaluation Pipelines'],
     links: [],
   },
@@ -73,7 +73,7 @@ const EXPERIENCES: Experience[] = [
     period: 'OCT 2025 – JUN 2026',
     location: 'Dayton, NJ',
     type: 'Lab',
-    description: 'Prepared sample batches for chemical analysis through preservation, spiking, reagent addition, digestion, and filtration, then documented sample preparation using Microsoft Excel scripts, LIMS (Laboratory Information Management Systems), and Clinisys software.',
+    description: 'I prepared sample batches for chemical analysis through preservation, spiking, reagent addition, digestion, and filtration, and documented the process in Excel, LIMS, and Clinisys.',
     stack: ['LIMS', 'Clinisys', 'Microsoft Excel', 'Chemical Analysis', 'Lab Documentation'],
     links: [],
   },
@@ -179,7 +179,7 @@ export default function Experience() {
                       </div>
                     )}
 
-                    <p className="text-sm text-muted-foreground leading-relaxed mb-5">
+                    <p className="text-sm text-muted-foreground leading-relaxed mb-5 text-pretty">
                       {exp.description}
                     </p>
 
