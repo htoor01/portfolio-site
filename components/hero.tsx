@@ -105,7 +105,7 @@ export default function Hero() {
             </div>
             <div className="border-t border-border pt-3">
               <span className="text-muted-foreground">→ </span>
-              <span className="text-foreground">Actively looking for Software Engineering Backend and Infrastructure roles</span>
+              <span className="text-foreground">Actively looking for Software Engineering Backend and Infrastructure roles.</span>
             </div>
           </div>
         </motion.div>
